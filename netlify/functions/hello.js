@@ -15,7 +15,7 @@ function handler() {
     return __awaiter(this, void 0, void 0, function* () {
         return {
             statusCode: 200,
-            body: JSON.stringify({ value: "Hello from Netlify Functions!" }),
+            body: JSON.stringify({ value: "Hello::: from Netlify Functions!" }),
         };
     });
 }
