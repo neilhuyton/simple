@@ -1,0 +1,15 @@
+{
+  "name": "simple-netlify-typescript-app",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.functions.json",
+    "start": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.8.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "netlify-cli": "^17.34.0"
+  }
+}
